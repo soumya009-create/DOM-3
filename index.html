@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>recepie app</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main">
+        <div class="header">
+            <h1>RECEPIE MASTER</h1>
+        </div>
+      <div class="food-selection" id="food-selection">
+        <h4>what do you want to cook ?</h4>
+        <div class="options">
+
+    <button class="btn" onclick="showRecepie('ITALIAN')">ITALIAN</button>
+    <button class="btn" onclick="showRecepie('INDIAN')">INDIAN</button>
+    <button class="btn" onclick="showRecepie('KOREAN')">KOREAN</button>
+    <button class="btn" onclick="showRecepie('CHINESE')">CHINESE</button>
+    
+   
+        </div>
+      </div>
+        
+        <div id="recipe-area" class="recipe-section hidden">
+            <button onclick="goBack()" class="back">Back</button>
+            <h2 id="recipe-title">Recipe Title</h2>
+            <h3>INGREDIANTS :</h3>
+            <ul class="ingrediantlist"></ul>
+            <h3 class="ins">INSTRUCTIONS :</h3>
+            <ul class="instructionlist"></ul>
+            <p>Recipe details will go here...</p>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+
+</html>
